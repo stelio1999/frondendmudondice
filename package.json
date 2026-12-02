@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "tsx src/server.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "test-pdf": "ts-node test-pdf.ts"
+    "test-pdf": "ts-node test-pdf.ts",
+    "start": "tsx src/server.ts"
   },
   "keywords": [],
   "author": "",
